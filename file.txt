@@ -2,7 +2,11 @@ A
 B
 C
 <<<<<<< HEAD
+<<<<<<< HEAD
 login
 =======
 payment
 >>>>>>> feature-payment
+=======
+D
+>>>>>>> feature
