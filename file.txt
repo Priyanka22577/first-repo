@@ -1,4 +1,8 @@
 A
 B
 C
+<<<<<<< HEAD
 login
+=======
+payment
+>>>>>>> feature-payment
